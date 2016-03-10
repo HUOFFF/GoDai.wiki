@@ -1,4 +1,4 @@
-# **App name**
+# **GO Dai**
 **Team**
 * HUOFFF（胡耀烽） 
 
