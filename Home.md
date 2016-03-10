@@ -20,10 +20,10 @@
 
 
   1428996094@qq.com
-* Scrummaster：黄俊荣
+* ScrumMaster：黄俊荣
 
 
-  Scrumowner：麦铖
+  ProductOwner：麦铖
 
 
   Developer：胡耀烽  黄岳铿   黄俊荣    麦铖
