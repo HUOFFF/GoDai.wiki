@@ -36,7 +36,7 @@
 * [IdeaProposal](https://github.com/HUOFFF/GoDai/wiki/Idea-Proposal)
 
 **Product Backlog**
-* Link to the issues labelled by ‘Product Backlog’
+* [Product Backlog](https://ke.xeonforce.com/index.php?share/file&user=526&sid=ZqTvmNzJ)
 
 
 **Architecture & Design**
