@@ -1,73 +1,72 @@
 # **GO Dai**
-**Team**
-* HUOFFF（胡耀烽） 
+## **Team**
+* HUOFFF（胡耀烽）
 
-* maicheng(麦铖)
-
-* Hjunrong（黄俊荣）
-
-* 498733922（黄岳铿）
-* pictures
-* email
+  Developer
 
   m18316579242@163.com
 
+ 
 
-  498733922@qq.com
+* maicheng(麦铖)
 
+  ProductOwner,Developer
 
   397224095@qq.com
 
+* Hjunrong（黄俊荣）
+
+  ScrumMaster,Developer
 
   1428996094@qq.com
-* ScrumMaster：黄俊荣
+
+* 498733922（黄岳铿）
+
+  Developer
+
+  498733922@qq.com
+* pictures
 
 
-* ProductOwner：麦铖
+## **Short description of the app**
 
 
-* Developer：胡耀烽  黄岳铿   黄俊荣    麦铖
-
-
-**Short description of the app**
-
-
-**Idea Proposal**
+## **Idea Proposal**
 * [IdeaProposal](https://github.com/HUOFFF/GoDai/wiki/Idea-Proposal)
 
-**Product Backlog**
+## **Product Backlog**
 * [Product Backlog](https://github.com/HUOFFF/GoDai/issues?q=is%3Aissue+is%3Aopen+label%3A%22Product+Backlog%22)
 
 
-**Architecture & Design**
+## **Architecture & Design**
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 
-**Content**
+## **Content**
 
 
-**Sprint Planning**
+## **Sprint Planning**
 
 
-**Scrums**
+## **Scrums**
 
 
-**Demo & Retrospectives**
+## **Demo & Retrospectives**
 
 
-**Code**
+## **Code**
 
 
-**Testing**
+## **Testing**
 
 
-**Process description**
+## **Process description**
 
 
-**Communications**
+## **Communications**
 
 
-**Calendar**
+## **Calendar**
 
 
-**Tools**
+## **Tools**
