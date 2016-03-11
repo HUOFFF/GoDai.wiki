@@ -2,11 +2,11 @@
 **Team**
 * HUOFFF（胡耀烽） 
 
-  maicheng(麦铖)
+* maicheng(麦铖)
 
-  Hjunrong（黄俊荣）
+* Hjunrong（黄俊荣）
 
-  498733922（黄岳铿）
+* 498733922（黄岳铿）
 * pictures
 * email
 
@@ -23,10 +23,10 @@
 * ScrumMaster：黄俊荣
 
 
-  ProductOwner：麦铖
+* ProductOwner：麦铖
 
 
-  Developer：胡耀烽  黄岳铿   黄俊荣    麦铖
+* Developer：胡耀烽  黄岳铿   黄俊荣    麦铖
 
 
 **Short description of the app**
