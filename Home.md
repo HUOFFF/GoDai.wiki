@@ -1,4 +1,4 @@
-# **GO Dai**
+# **GO Dai(Go代)**
 ## **Team**
 * HUOFFF（胡耀烽）
 
