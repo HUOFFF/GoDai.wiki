@@ -1,61 +1,102 @@
-### List the US you will implement
-* #US1 – Watch some colorful pictures
-* #US2 – Touch the object to play the sound (name/color)
+## List the US you will implement
+* **US1** – 作为一个用户，我需要在app上注册我的信息，并且登陆进app。
+* **US2** – 我需要在app上发布我想要别人帮拿快递的请求。
 
 
-### Label
+## Label
 [Sprint 1 backlog](https://ke.xeonforce.com/index.php?share/file&user=526&sid=szUhpmIG)
             
-### Decompose each story into tasks
-* #US1
-* #T1 – Choose the images (30~40) we will use and upload them into the system
-* #T2 - Display the image into the screen
-* #T3 - Implement the slide function to change the pictures
-* #US2
-* #T4 - Assign a sound to an image
-* #T5 - Touch the image to play the sound
-* #T6 - Show a message with the name of the object of the image
+## Decompose each story into tasks
+### US1-作为一个用户，我需要在app上注册我的信息，并且登陆进app。
+* **T1** – 学习编写登陆注册的代码，查看android说明文档
+* **T2** - 创建app初始界面
+* **T3** - 创建app注册登陆文本框和按钮
+* **T4** - 编写注册登录后台工作代码
+* **T5** - 调试测试登陆和注册功能
 
-### Assign the tasks to dev
+
+### US2-我需要在app上发布我想要别人帮拿快递的请求。
+* **T6** - 学习编写相关功能代码，查看android说明文档
+* **T7** - 创建app发布需求界面
+* **T8** - 创建app发布需求文本框和按钮
+* **T9** - 编写记录需求信息的后台代码和相关操作代码
+* **T10** - 创建需求公共栏界面
+* **T11** - 调试测试此功能代码
+
+## Assign the tasks to dev
 * **T1**
 
 
-  Developer: Lucas
+  Developer: 麦城 胡耀烽
 
 
-  Time: 4 Hours
+  Time: A week
 * **T2**
 
 
-  Developer: William
+  Developer: 胡耀烽
 
 
-  Time: 6 Hours (Implementation)
+  Time: 2 days
 * **T3**
 
 
-  Developer: William
+  Developer: 胡耀烽
 
 
-  Time: 9 Hours  (Research + Implementation)
+  Time: 2 days
 * **T4**
 
 
-  Developer: Eva
+  Developer: 麦铖
 
 
-  Time: 8 Hours
+  Time: 2 days
 * **T5**
 
 
-  Developer: Eva
+  Developer: 麦铖
 
 
-  Time: 8 Hours
+  Time: 2 days
 * **T6**
 
 
-  Developer: Lucas
+  Developer: 黄俊荣 黄岳铿
 
 
-  Time: 10 Hours (Research + Implementation)
+  Time: a week
+* **T7**
+
+
+  Developer: 黄俊荣
+
+
+  Time: two days
+* **T8**
+
+
+  Developer: 黄俊荣
+
+
+  Time: two days
+* **T9**
+
+
+  Developer: 黄俊荣
+
+
+  Time: two days
+* **T10**
+
+
+  Developer: 黄岳铿
+
+
+  Time: two days
+* **T11**
+
+
+  Developer: 黄岳铿
+
+  Time: one day
