@@ -36,7 +36,7 @@
 
 ## **Product Backlog**
 * [Product Backlog](https://github.com/HUOFFF/GoDai/issues?q=is%3Aissue+is%3Aopen+label%3A%22Product+Backlog%22)
-
+* [Product Backlog](https://github.com/HUOFFF/GoDai/issues/2)
 
 ## **Architecture & Design**
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
