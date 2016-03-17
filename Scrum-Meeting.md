@@ -23,22 +23,13 @@ App开发经验欠缺，sprint backlog写的不够细化。
 **1. 上周干了什么？**
 
 
-Scrum分组角色确定。学习环境配置，解决配置问题。确定工作方向，第一次讨论完成idea proposal。
-
-
-Scrum meeting中报告问题。
+学习环境配置，解决配置问题。参与完成idea proposal,Scrum meeting中报告问题。
 
 
 **2. 下周要干什么？**
 
 
-完成第一次具有风险的sprint backlog的任务流程，确定自己的分配任务。
-
-
-完成任务编码。
-
-
-过程中产生的问题总结，下周的scrum meeting中报告。
+完成第一次具有风险的sprint backlog的任务流程，确定自己的分配任务。完成任务编码。过程中产生的问题总结，下周的scrum meeting中报告。
 
 
 **3. 有什么问题？**
