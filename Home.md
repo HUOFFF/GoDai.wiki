@@ -50,7 +50,7 @@
 
 
 ## Scrum Meeting
-
+[Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
 
 
 ## **Scrums**
