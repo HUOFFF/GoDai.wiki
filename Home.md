@@ -46,6 +46,11 @@
 
 
 ## **Sprint Planning**
+[Sprint Planning](https://github.com/HUOFFF/GoDai/wiki/Sprint-Planning)
+
+
+## Scrum Meeting
+
 
 
 ## **Scrums**
