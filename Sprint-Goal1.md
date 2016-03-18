@@ -1,13 +1,13 @@
 ## List the US you will implement
-* **US1** – 作为一个用户，我需要在app上注册我的信息，并且登陆进app。
-* **US2** – 我需要在app上发布我想要别人帮拿快递的请求。
+* **第一次使用的用户** – 作为一个用户，我需要在app上注册我的信息，并且登陆进app。
+* **发布快递的用户** – 我需要在app上发布我想要别人帮拿快递的请求。
 
 
 ## Label
 [Sprint 1 backlog](https://ke.xeonforce.com/index.php?share/file&user=526&sid=szUhpmIG)
             
 ## Decompose each story into tasks
-### US1-作为一个用户，我需要在app上注册我的信息，并且登陆进app。
+### 第一次使用的用户-作为一个用户，我需要在app上注册我的信息，并且登陆进app。
 * **T1** – 学习编写登陆注册的代码，查看android说明文档
 * **T2** - 创建app初始界面
 * **T3** - 创建app注册登陆文本框和按钮
@@ -15,7 +15,7 @@
 * **T5** - 调试测试登陆和注册功能
 
 
-### US2-我需要在app上发布我想要别人帮拿快递的请求。
+### 发布快递的用户-我需要在app上发布我想要别人帮拿快递的请求。
 * **T6** - 学习编写相关功能代码，查看android说明文档
 * **T7** - 创建app发布需求界面
 * **T8** - 创建app发布需求文本框和按钮
