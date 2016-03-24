@@ -4,6 +4,8 @@
 
 ## Label
 [Sprint 1 backlog](https://ke.xeonforce.com/index.php?share/file&user=526&sid=szUhpmIG)
+
+[燃尽图](https://ke.xeonforce.com/index.php?share/file&user=526&sid=loTBpZdh)
             
 ## Decompose each story into tasks
 ### 第一次使用的用户-作为一个用户，我需要在app上注册我的信息，并且登陆进app。
