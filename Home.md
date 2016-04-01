@@ -50,7 +50,7 @@
 ## **Sprint Planning**
 [Sprint Goal1](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal1)
 
-[Sprint backlog2](http://ke.xeonforce.com/index.php?share/file&user=526&sid=SBNViwaW)
+[Sprint Goal2](https://github.com/HUOFFF/GoDai/wiki/SprintGoal2)
 
 ## Scrum Meeting
 [Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
