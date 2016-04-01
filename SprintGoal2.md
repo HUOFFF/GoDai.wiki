@@ -59,23 +59,35 @@
 
   Developer: 麦铖
 
+  Time: 2 days
+
 * **T6**
 
   Developer: 黄俊荣 
+
+  Time: 2 days
 
 
 * **T7**
 
   Developer: 黄俊荣 
 
+  Time: 2 days
+
 * **T8**
 
   Developer: 黄俊荣 
+
+  Time: 2 days
 
 * **T9**
 
   Developer: 黄岳铿
 
+  Time: 2 days
+
 * **T10**
 
   Developer: 黄岳铿
+
+  Time: 2 days
