@@ -51,6 +51,8 @@
 
 [Sprint Goal2](https://github.com/HUOFFF/GoDai/wiki/SprintGoal2)
 
+[Sprint Goal3](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal3) 
+               
 ## Scrum Meeting
 [Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
 
