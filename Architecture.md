@@ -3,7 +3,7 @@
 
 采用MVC架构
 
-![](https://ke.xeonforce.com/index.php?share/file&user=526&sid=ZatxiXSq)
+![](http://images.cnitblog.com/news/24634/201409/031757381724964.gif)
 
 * Model（模型）是应用程序中用于处理应用程序数据逻辑的部分。
 
