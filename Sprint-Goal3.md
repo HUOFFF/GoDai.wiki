@@ -1,0 +1,94 @@
+## List the US you will implement
+* **US1** – 作为一个用户，我希望能对个人信息进行设置，能够查看自己的相关信息. 
+
+* **US2** – 我想接下悬赏栏的快递需求，我需要了解接单后的快递信息，还需要客户的联系方式 
+
+
+
+## Label
+[Sprint 3 backlog](https://ke.xeonforce.com/index.php?share/file&user=526&sid=fiPVAcoF)
+
+            
+## Decompose each story into tasks
+### US1-作为一个用户，我希望能对个人信息进行设置，能够查看自己的相关信息
+* **T1** – 学习编写信息界面功能的代码，查看android说明文档
+* **T2** - 创建个人信息栏界面 
+* **T3** - 创建设置信息按钮 
+* **T4** - 编写修改信息后台工作代码 
+* **T5** - 调试测试修改信息功能
+
+### US2-我想接下悬赏栏的快递需求，我需要了解接单后的快递信息，还需要客户的联系方式 
+
+* **T6** - 创建app领取按钮 
+* **T7** - 创建悬赏栏数据库 
+* **T8** - 编写需求信息后台代码和领取操作代码 
+* **T9** - 创建接单后的用户快递信息界面 
+* **T10** - 调试测试此功能代码
+
+## Assign the tasks to dev
+* **T1**
+
+
+  Developer: 麦城 胡耀烽 黄俊荣 黄岳铿
+
+
+  Time: A week
+* **T2**
+
+
+  Developer: 胡耀烽
+
+
+  Time: 2 days
+* **T3**
+
+
+  Developer: 胡耀烽 
+
+
+
+  Time: 2 days
+* **T4**
+
+
+  Developer: 麦铖
+
+
+  Time: 2 days
+* **T5**
+
+
+  Developer: 麦铖
+
+  Time: 2 days
+
+* **T6**
+
+  Developer: 黄俊荣 
+
+  Time: 2 days
+
+
+* **T7**
+
+  Developer: 黄俊荣 
+
+  Time: 2 days
+
+* **T8**
+
+  Developer: 黄俊荣 
+
+  Time: 2 days
+
+* **T9**
+
+  Developer: 黄岳铿
+
+  Time: 2 days
+
+* **T10**
+
+  Developer: 黄岳铿
+
+  Time: 2 days
