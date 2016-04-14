@@ -35,8 +35,7 @@
 * [IdeaProposal](https://github.com/HUOFFF/GoDai/wiki/Idea-Proposal)
 
 ## **Product Backlog**
-* [Product Backlog](https://github.com/HUOFFF/GoDai/issues?q=is%3Aissue+is%3Aopen+label%3A%22Product+Backlog%22)
-* [Product Backlog Ver1.1](https://github.com/HUOFFF/GoDai/issues/2)
+* [Product Backlog](https://ke.xeonforce.com/index.php?share/file&user=526&sid=UMlixJIR)
 * [用例图](https://ke.xeonforce.com/index.php?share/file&user=526&sid=XyoZdfhk)
 
 
