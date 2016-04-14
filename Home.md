@@ -40,7 +40,7 @@
 
 
 ## **Architecture & Design**
-* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+* [Architecture](https://github.com/HUOFFF/GoDai/wiki/Architecture)
 
 
 ## **Content**
@@ -49,7 +49,7 @@
 ## **Sprint Planning**
 [Sprint Goal1](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal1)
 
-[Sprint Goal2](https://github.com/HUOFFF/GoDai/wiki/SprintGoal2)
+[Sprint Goal2](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal2)
 
 [Sprint Goal3](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal3) 
                
