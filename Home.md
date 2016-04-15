@@ -43,9 +43,6 @@
 * [Architecture](https://github.com/HUOFFF/GoDai/wiki/Architecture)
 
 
-## **Content**
-
-
 ## **Sprint Planning**
 [Sprint Goal1](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal1)
 
@@ -57,6 +54,9 @@
 [Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
 
 [Scrum Meeting 2](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting2)
+
+
+[Scrum Meeting 3](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting3)
 
 
 ## **Scrums**
