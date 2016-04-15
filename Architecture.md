@@ -31,10 +31,8 @@
 |java	|activity|	控件按钮活动|
 |java	|adapter|	控件适配器|
 |java	|config|	配置文件|
-|java	|DatabaseHelper|	数据库适配器|
 |java	|UserService|	用户登录注册数据库处理|
 |java	|fragment|	声明周期处理事件|
-|res	|color|	界面颜色|
 |res	|drawable|	界面图片|
 |res	|layout|	界面框架|
 |res	|minmap|	app启动图标|
