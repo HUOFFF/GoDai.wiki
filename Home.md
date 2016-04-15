@@ -56,7 +56,7 @@
 ## Scrum Meeting
 [Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
 
-[Scrum Meeting 2](https://github.com/HUOFFF/GoDai/wiki/scrum-meeting2)
+[Scrum Meeting 2](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting2)
 
 
 ## **Scrums**
