@@ -44,19 +44,19 @@
 
 
 ## **Sprint Planning**
-[Sprint Goal1](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal1)
+* [Sprint Goal1](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal1)
 
-[Sprint Goal2](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal2)
+* [Sprint Goal2](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal2)
 
-[Sprint Goal3](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal3) 
+* [Sprint Goal3](https://github.com/HUOFFF/GoDai/wiki/Sprint-Goal3) 
                
 ## Scrum Meeting
-[Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
+* [Scrum Meeting](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting)
 
-[Scrum Meeting 2](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting2)
+* [Scrum Meeting 2](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting2)
 
 
-[Scrum Meeting 3](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting3)
+* [Scrum Meeting 3](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting3)
 
 
 ## **Scrums**
@@ -65,7 +65,7 @@
 ## **Demo & Retrospectives**
 
 
-[Demo_1](http://ke.xeonforce.com/index.php?share/file&user=526&sid=dCNzGvbf)
+* [Demo_1](http://ke.xeonforce.com/index.php?share/file&user=526&sid=dCNzGvbf)
 
 ## **Code**
 
