@@ -30,10 +30,9 @@
 |manifests|	|	安卓主界面|
 |java	|activity|	控件按钮活动|
 |java	|adapter|	控件适配器|
-|java	|asynctask|	异步任务机制|
-|java	|bean|	多重继承功能|
 |java	|config|	配置文件|
-|java	|dbadapter|	数据库适配器|
+|java	|DatabaseHelper|	数据库适配器|
+|java	|UserService|	用户登录注册数据库处理|
 |java	|fragment|	声明周期处理事件|
 |res	|color|	界面颜色|
 |res	|drawable|	界面图片|
