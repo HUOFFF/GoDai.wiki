@@ -68,6 +68,10 @@
 
 * [Demo_1](http://ke.xeonforce.com/index.php?share/file&user=526&sid=dCNzGvbf)
 
+* [Demo_2](http://ke.xeonforce.com/index.php?share/file&user=526&sid=PFZQcbjh)
+
+* [Demo_3](http://ke.xeonforce.com/index.php?share/file&user=526&sid=AcVIgzMT)
+
 ## **Code**
 
 * [Code](https://github.com/HUOFFF/GoDai)
