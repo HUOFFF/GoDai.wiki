@@ -96,3 +96,8 @@
 
 
 ## **Tools**
+Android Studio
+
+PhotoShop
+
+Visio 
