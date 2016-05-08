@@ -29,7 +29,7 @@
 
 
 ## **Short description of the app**
-
+一个帮你拿快递的app
 
 ## **Idea Proposal**
 * [IdeaProposal](https://github.com/HUOFFF/GoDai/wiki/Idea-Proposal)
