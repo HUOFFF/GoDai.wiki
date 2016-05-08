@@ -58,7 +58,7 @@
 
 * [Scrum Meeting 3](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting3)
 
-* [Scrum Meeting 4]()
+* [Scrum Meeting 4](https://github.com/HUOFFF/GoDai/wiki/Scrum-Meeting4)
 
 * [Scrum Meeting 5]()
 
