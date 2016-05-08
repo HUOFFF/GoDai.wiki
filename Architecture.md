@@ -28,13 +28,15 @@
 |------|:------:|:-------|
 |根目录|	       |共享类|
 |manifests|	|	安卓主界面|
-|java	|activity|	控件按钮活动|
+|java	|activities|	控件按钮活动|
+|java	|domain|	获取设置数据|
 |java	|adapter|	控件适配器|
-|java	|config|	配置文件|
-|java	|UserService|	用户登录注册数据库处理|
+|java	|database|	数据库建立|
+|java	|Service|	数据库操作|
 |java	|fragment|	声明周期处理事件|
 |res	|drawable|	界面图片|
 |res	|layout|	界面框架|
+|res	|menu|	        界面菜单|
 |res	|minmap|	app启动图标|
 |res	|values|	界面设置|
 |assets	|	|界面资源|
