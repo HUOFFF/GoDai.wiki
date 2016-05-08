@@ -24,7 +24,7 @@
 
 # GoDai app的基本结构
 
-[GoDai结构图](https://ke.xeonforce.com/index.php?share/file&user=526&sid=UNiMHOmj)
+  [GoDai结构图](https://ke.xeonforce.com/index.php?share/file&user=526&sid=UNiMHOmj)
 
 * 界面层：app的基础界面，显示相关功能按钮及数据视图。
 
